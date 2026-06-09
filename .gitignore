@@ -1,0 +1,50 @@
+# Build outputs
+build*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.exe
+
+# Generated outputs
+out/
+config/known_people.generated.csv
+
+# Large third-party SDKs and model weights
+third-part/
+weights/
+
+# Local/private input data
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.avi
+*.mp4
+
+# Keep source and docs visible
+!.gitignore
+!README.md
+!CMakeLists.txt
+!run_match.bat
+!src/
+!src/**
+!scripts/
+!scripts/**
+!config/
+!config/**
+config/known_people.generated.csv
+
+# Editor/system files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini

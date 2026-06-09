@@ -1,0 +1,8 @@
+﻿# Optional manual gallery file.
+# The default run_match.bat flow generates config/known_people.generated.csv.
+# If you call FaceRecognition.exe manually with --gallery config/known_people.csv,
+# save this file as UTF-8 and use:
+#
+# name,image_path
+# Alice,../data/gallery/alice_01.jpg
+# Bob,../data/gallery/bob_01.jpg
