@@ -1,0 +1,36 @@
+Detected 1 face in my photo
+[DEBUG] myAlignedFace size: 112 x 112, channels: 3
+[DEBUG] myFeature size: 128 x 1, type: 5
+[DEBUG] myFeature norm: 11.716464
+[DEBUG] myFeature[0..4]: -1.256241, -0.732244, 1.399041, 0.176944, 1.819032
+Success: My face feature extracted
+Detected 22 faces in group photo
+[DEBUG] groupDets size: 22 x 15, cols=15
+[DEBUG] 1st detection: x=288.6 y=507.6 w=78.8 h=98.2 conf@4=310.9272
+[DEBUG] Full row: 288.6 507.6 78.8 98.2 310.9 542.3 347.2 542.8 327.9 562.8 311.9 577.2 342.9 578.9 0.9 
+[DEBUG] Face0 alignedFace size: 112 x 112
+[DEBUG] Face0 feature norm: 11.089848
+[DEBUG] Face0 feature[0..4]: -1.475837, 0.006107, 0.135607, 0.894901, 2.686982
+Face 1 similarity: 1.0000
+Face 2 similarity: 1.0000
+Face 3 similarity: 1.0000
+Face 4 similarity: 1.0000
+Face 5 similarity: 1.0000
+Face 6 similarity: 1.0000
+Face 7 similarity: 1.0000
+Face 8 similarity: 1.0000
+Face 9 similarity: 1.0000
+Face 10 similarity: 1.0000
+Face 11 similarity: 1.0000
+Face 12 similarity: 1.0000
+Face 13 similarity: 1.0000
+Face 14 similarity: 1.0000
+Face 15 similarity: 1.0000
+Face 16 similarity: 1.0000
+Face 17 similarity: 1.0000
+Face 18 similarity: 1.0000
+Face 19 similarity: 1.0000
+Face 20 similarity: 1.0000
+Face 21 similarity: 1.0000
+Face 22 similarity: 1.0000
+Result saved to result.jpg

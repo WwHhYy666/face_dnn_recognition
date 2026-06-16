@@ -1,0 +1,22 @@
+# Model weights (large files)
+models/*.onnx
+models/*.zip
+
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+# Output files
+face_database/*.jpg
+face_database/*.bin
+result*.jpg
+debug_*.jpg
+
+# IDE
+.vs/
+*.user
